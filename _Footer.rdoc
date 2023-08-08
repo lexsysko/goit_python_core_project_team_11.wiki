@@ -33,7 +33,8 @@ good bye: close | exit | q | quit
 
 list versions: l v
 
-show csv: ?csv 
+*show*
+    show csv: ?csv 
     show address: ?a 
     show address book: list address book | lab 
     show birthday: ?b 
