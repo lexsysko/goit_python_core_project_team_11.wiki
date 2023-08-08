@@ -12,7 +12,8 @@ restore: res
 
 change phone: =p Name old_phone new_phone
 
-delete address: -a Name address
+*delete* 
+    delete address: -a Name address
     delete all records: --- YES 
     delete birthday: -b Name 
     delete email: -e Name email
