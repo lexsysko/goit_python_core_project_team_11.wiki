@@ -1,6 +1,7 @@
 # Синтаксис команд Помічника
 
-add address: +a Name address 
+((*add*)) 
+    add address: +a Name address 
     add address book: +ab Name phone(, phone, phone) 
     add birthday: +b Name YYYY-MM-DD 
     add email: +e Name email 
