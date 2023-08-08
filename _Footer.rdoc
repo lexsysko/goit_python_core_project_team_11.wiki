@@ -11,6 +11,7 @@
 Синтаксис кожної команди можливо переглянути задавши "?" через пробіл після команди.
 
 # Повний синтаксис команд Помічника:
+команда: синтаксис
 
 *add* 
     add address: +a Name address 
@@ -58,4 +59,5 @@ next birthday: +nb number
     show page: ?pg 
     show phone: ?p Name 
 sorting files on folder: sorting path
+
 to birthday: 2b
