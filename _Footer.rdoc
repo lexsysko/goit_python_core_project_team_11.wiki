@@ -45,14 +45,17 @@ good bye: close | exit | q | quit
 
 list versions: l v
 
+next birthday: +nb number
+
 *show*
     show csv: ?csv 
-    show address: ?a 
+    show address: ?a Name
     show address book: list address book | lab 
-    show birthday: ?b 
+    show birthday: ?b Name
     show csv: ?csv 
-    show email: ?e 
+    show email: ?e Name
     show notes: ?n 
     show page: ?pg 
-    show phone: ?p 
+    show phone: ?p Name 
+sorting files on folder: sorting path
 to birthday: 2b
