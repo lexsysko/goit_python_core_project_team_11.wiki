@@ -15,7 +15,8 @@
 
 * [Підтримка користувачів](https://github.com/lexxai/goit_python_core_project_team_11/issues)
 
-![image](https://github.com/lexxai/goit_python_core_project_team_11/assets/3278842/cb0f99f2-a224-4a7f-b0b5-8e564fa6b2bb)
+![image](https://github.com/lexxai/goit_python_core_project_team_11/assets/3278842/2bf37685-e950-4be4-838d-08d36b309cec)
+
 
 * [README розробнику ](https://github.com/lexxai/goit_python_core_project_team_11/wiki/README-%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D0%BA%D1%83)
 
