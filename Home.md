@@ -15,10 +15,14 @@
 
 * [Підтримка користувачів](https://github.com/lexxai/goit_python_core_project_team_11/issues)
 
-![image](https://github.com/lexxai/goit_python_core_project_team_11/assets/3278842/2bf37685-e950-4be4-838d-08d36b309cec)
 
-* YouTube video: https://youtu.be/oPinojZh5rg
+![image](https://github.com/lexxai/goit_python_core_project_team_11/assets/3278842/2bf37685-e950-4be4-838d-08d36b309cec)
+![image](https://github.com/lexxai/goit_python_core_project_team_11/assets/3278842/f9ac1a44-6316-4789-9d3d-a7513eface25)
+
+
+* YouTube video: 
+  - Презентація проєкту: https://youtu.be/ZYg62JWlqEw
+  - Встановлення додатку в середовищі Linux та приклад роботи додатку для презентації (v.0.6.0): https://youtu.be/oPinojZh5rg
+
 
 * [README розробнику ](https://github.com/lexxai/goit_python_core_project_team_11/wiki/README-%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D0%BA%D1%83)
-
-
