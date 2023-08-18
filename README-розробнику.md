@@ -161,6 +161,21 @@ List of commands: add address ('+a'), add address book ('+ab'), add birthday ('+
 Enter your command >>> q
 Goodbye. We are looking forward to seeing you again.
 ```
+## Automatic tests
+
+### test by unittest
+```
+pip install pytest
+pytest
+============================================================ test session starts =============================================================
+platform win32 -- Python 3.11.4, pytest-7.4.0, pluggy-1.2.0
+rootdir: ...\goit_python_core_project_team_11
+collected 27 items
+
+tests\assistant_bot_test.py ...........................                                                                                 [100%]
+
+============================================================= 27 passed in 1.14s ============================================================= 
+```
 
 ### COMMANDS
 
