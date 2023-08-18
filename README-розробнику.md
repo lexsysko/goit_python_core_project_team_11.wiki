@@ -161,9 +161,9 @@ List of commands: add address ('+a'), add address book ('+ab'), add birthday ('+
 Enter your command >>> q
 Goodbye. We are looking forward to seeing you again.
 ```
-## Automatic tests
+### Automatic tests
 
-### test by unittest
+#### test by unittest
 ```
 pip install pytest
 pytest
